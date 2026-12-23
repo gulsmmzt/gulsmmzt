@@ -14,11 +14,11 @@ Computer Engineering student at **Istanbul Topkapı University**, interested in 
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java · JavaScript · SQL · C++ · HTML/CSS · C
-**Frontend:** React · Material UI · Tailwind CSS · Vite
-**Backend:** Spring Boot · Spring Security · JWT · REST APIs
-**Databases:** PostgreSQL · Microsoft SQL Server · Supabase
-**Tools:** Git · GitHub · IntelliJ IDEA · VS Code · PlatformIO
+- **Languages:** Java · C · C++ · JavaScript · SQL · HTML/CSS
+- **Frontend:** React · Material UI · Tailwind CSS · Vite
+- **Backend:** Spring Boot · Spring Security · JWT · REST APIs
+- **Databases:** PostgreSQL · Microsoft SQL Server · Supabase
+- **Tools:** Git · GitHub · IntelliJ IDEA · VS Code · PlatformIO
 
 ## 📫 Connect
 
