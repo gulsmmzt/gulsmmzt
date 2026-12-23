@@ -7,6 +7,7 @@ Computer Engineering student at **Istanbul Topkapı University**, interested in 
 | Project | Description | Tech |
 |---|---|---|
 | [**Lunarcana**](https://github.com/gulsmmzt/GulsumOzata23040102075web) | Tarot & Moon Coin e-commerce site with JWT auth, admin panel, purchase history and AI-assisted readings | React, MUI, Spring Boot, PostgreSQL |
+| [**Rotation-Robust CNNs**](https://github.com/gulsmmzt/rotation-robust-cnn) | Comparing rotation augmentation, orientation normalisation and multi-task CNNs (accuracy 49% → 99.9%) | Python, PyTorch, OpenCV |
 | [**Dolap – E-Commerce (OOP)**](https://github.com/gulsmmzt/Dolap-Ecommerce-OOP) | Console-based second-hand marketplace built with Factory and Strategy patterns | Java, OOP |
 | [**Crime Case DB**](https://github.com/gulsmmzt/CrimeCaseDBHW) | Relational database for criminal case and detective investigation management | SQL Server, T-SQL |
 | [**TOPKAPI GATE Website**](https://github.com/gulsmmzt/topkapigate-web) | Website and admin panel for a Teknofest FPGA team | HTML, Tailwind CSS, JavaScript, Supabase |
@@ -14,10 +15,11 @@ Computer Engineering student at **Istanbul Topkapı University**, interested in 
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Java · C · C++ · JavaScript · SQL · HTML/CSS
+- **Languages:** Java · Python · C · C++ · JavaScript · SQL · HTML/CSS
 - **Frontend:** React · Material UI · Tailwind CSS · Vite
 - **Backend:** Spring Boot · Spring Security · JWT · REST APIs
 - **Databases:** PostgreSQL · Microsoft SQL Server · Supabase
+- **AI / Computer Vision:** PyTorch · OpenCV · scikit-learn · NumPy
 - **Tools:** Git · GitHub · IntelliJ IDEA · VS Code · PlatformIO
 
 ## 📫 Connect
